@@ -4,351 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/png" href="favicon.png">
-<title>GQ Recovery Newry | Vehicle Recovery & Transport</title>
-<meta name="description" content="24/7 vehicle recovery, breakdown assistance and car transport in Newry, Dundalk, Drogheda, Dublin and across Ireland. Fast response. Call GQ Recovery on 07910 301692.">
-<style>
-:root{
-    --blue:#063b8e;
-    --dark:#071525;
-    --yellow:#ffbf00;
-    --light:#f4f7fb;
-    --white:#ffffff;
-}
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, Helvetica, sans-serif;
-}
-
-body{
-    color:#1b1b1b;
-    background:var(--white);
-    line-height:1.6;
-}
-
-.topbar{
-    background:var(--dark);
-    color:white;
-    padding:10px 8%;
-    text-align:right;
-    font-weight:bold;
-}
-
-.topbar a{
-    color:var(--yellow);
-    text-decoration:none;
-}
-
-nav{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:5px 8%;
-    background:white;
-    box-shadow:0 2px 12px rgba(0,0,0,.08);
-    position:sticky;
-    top:0;
-    z-index:10;
-}
-
-.logo img{
-    height:120px;
-    width:auto;
-    display:block;
-}
-
-nav a{
-    color:#222;
-    text-decoration:none;
-    margin-left:22px;
-    font-weight:bold;
-}
-
-.nav-call{
-    background:var(--yellow);
-    color:#000;
-    padding:12px 18px;
-    border-radius:50px;
-}
-
-.hero{
-    min-height:100vh;
-    background:
-    linear-gradient(rgba(7,21,37,.70), rgba(7,21,37,.70)),
-    url("hero.jpg");
-    background-size:cover;
-    background-position:center;
-    display:flex;
-    align-items:center;
-    padding:0 8%;
-    color:white;
-}
-
-.hero-content{
-    max-width:760px;
-    background:rgba(0,0,0,.35);
-    padding:45px;
-    border-radius:20px;
-    backdrop-filter:blur(5px);
-}
-
-.hero h1{
-    font-size:3.2rem;
-    line-height:1.15;
-    margin-bottom:20px;
-    font-weight:900;
-}
-
-.hero p{
-    font-size:1.3rem;
-    margin-bottom:30px;
-}
-
-.buttons{
-    display:flex;
-    gap:15px;
-    flex-wrap:wrap;
-}
-
-.btn{
-    display:inline-block;
-    padding:15px 28px;
-    border-radius:6px;
-    font-weight:bold;
-    text-decoration:none;
-}
-
-.btn-primary{
-    background:var(--yellow);
-    color:#000;
-}
-
-.btn-secondary{
-    border:2px solid white;
-    color:white;
-}
-
-section{
-    padding:90px 8%;
-}
-
-.section-title{
-    text-align:center;
-    margin-bottom:45px;
-}
-
-.section-title h2{
-    color:var(--blue);
-    font-size:2.6rem;
-}
-
-.section-title p{
-    color:#555;
-    margin-top:10px;
-}
-
-.about{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:50px;
-    align-items:center;
-}
-
-.about img{
-    width:100%;
-    border-radius:18px;
-    box-shadow:0 18px 45px rgba(0,0,0,.22);
-}
-
-.about h3{
-    font-size:2.2rem;
-    color:var(--dark);
-    margin-bottom:15px;
-}
-
-.services{
-    background:var(--light);
-}
-
-.service-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-    gap:25px;
-}
-
-.card{
-    background:white;
-    padding:35px;
-    border-radius:16px;
-    box-shadow:0 15px 40px rgba(0,0,0,.12);
-    border-top:6px solid var(--yellow);
-    transition:.3s;
-}
-
-.card:hover{
-    transform:translateY(-8px);
-}
-
-.card h3{
-    color:var(--blue);
-    margin-bottom:12px;
-    font-size:1.35rem;
-}
-
-.callout{
-    background:
-    linear-gradient(rgba(6,59,142,.92), rgba(6,59,142,.92)),
-    url("truck2.jpg");
-    background-size:cover;
-    background-position:center;
-    color:white;
-    text-align:center;
-    border-radius:22px;
-    padding:65px 25px;
-    box-shadow:0 20px 45px rgba(0,0,0,.18);
-}
-
-.callout h2{
-    font-size:2.5rem;
-    margin-bottom:15px;
-}
-
-.gallery{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:22px;
-}
-
-.gallery img{
-    width:100%;
-    height:300px;
-    object-fit:cover;
-    border-radius:18px;
-    box-shadow:0 12px 32px rgba(0,0,0,.16);
-    transition:.3s;
-}
-
-.gallery img:hover{
-    transform:scale(1.03);
-}
-
-.areas{
-    background:var(--light);
-}
-
-.area-card{
-    text-align:center;
-}
-
-.contact{
-    background:var(--dark);
-    color:white;
-}
-
-.contact-grid{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:35px;
-}
-
-.contact-box{
-    background:rgba(255,255,255,.08);
-    padding:38px;
-    border-radius:18px;
-    border:1px solid rgba(255,255,255,.12);
-}
-
-.contact a{
-    color:var(--yellow);
-    font-size:1.5rem;
-    font-weight:bold;
-    text-decoration:none;
-}
-
-footer{
-    background:#030b14;
-    color:white;
-    text-align:center;
-    padding:22px;
-}
-
-.floating-call{
-    position:fixed;
-    right:20px;
-    bottom:20px;
-    background:var(--yellow);
-    color:#000;
-    padding:16px 22px;
-    border-radius:50px;
-    font-weight:bold;
-    text-decoration:none;
-    box-shadow:0 8px 20px rgba(0,0,0,.25);
-    z-index:20;
-}
-
-@media(max-width:800px){
-    .topbar{
-        text-align:center;
-    }
-
-    nav{
-        display:block;
-        text-align:center;
-        padding:10px 5%;
-    }
-
-    .logo img{
-        height:95px;
-        margin:0 auto;
-    }
-
-    nav div:last-child{
-        margin-top:12px;
-    }
-
-    nav a{
-        margin:0 6px;
-        font-size:.85rem;
-    }
-
-    .nav-call{
-        display:inline-block;
-        margin-top:10px;
-    }
-
-    .hero{
-        min-height:82vh;
-        text-align:center;
-    }
-
-    .hero-content{
-        padding:30px 22px;
-    }
-
-    .hero h1{
-        font-size:2.8rem;
-    }
-
-    .hero p{
-        font-size:1.05rem;
-    }
-
-    .buttons{
-        justify-content:center;
-    }
-
-    .about,
-    .contact-grid{
-        grid-template-columns:1fr;
-    }
-
-    section{
-        padding:65px 6%;
-    }
-}
-</style>
+<title>24/7 Car & Breakdown Recovery Newry, Armagh & Dundalk | GQ Recovery</title>
+<meta name="description" content="24-hour car recovery and towing from Newry, covering Camlough, Forkhill, Markethill, Armagh, Dundalk, Drogheda and Dublin. Call +44 7910 301692.">
+<link rel="canonical" href="https://gqrecovery.co.uk/">
+<meta property="og:title" content="24/7 Car & Breakdown Recovery Newry, Armagh & Dundalk | GQ Recovery">
+<meta property="og:description" content="24-hour car recovery and towing from Newry, covering Camlough, Forkhill, Markethill, Armagh, Dundalk, Drogheda and Dublin. Call +44 7910 301692.">
+<meta property="og:url" content="https://gqrecovery.co.uk/">
+<meta property="og:image" content="https://gqrecovery.co.uk/hero.jpg">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://gqrecovery.co.uk/#business","name":"GQ Recovery","url":"https://gqrecovery.co.uk/","telephone":"+447910301692","image":"https://gqrecovery.co.uk/truck1.jpg","logo":"https://gqrecovery.co.uk/logo.jpg","areaServed":["Newry","Camlough","Bessbrook","Forkhill","Mullaghbawn","Crossmaglen","Cullyhanna","Silverbridge","Armagh","Markethill","Loughgilly","Keady","Newtownhamilton","Warrenpoint","Rostrevor","Kilkeel","Hilltown","Rathfriland","Banbridge","Dundalk","Omeath","Carlingford","Drogheda","Dunleer","Castlebellingham","Dublin","Swords","Balbriggan"],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"00:00","closes":"23:59"}}</script>
 </head>
 
 <body>
@@ -366,27 +30,26 @@ footer{
         <a href="#services">Services</a>
         <a href="#gallery">Gallery</a>
         <a href="#areas">Areas</a>
-        <a href="#contact" class="nav-call">Call Now</a>
+        <a href="tel:+447910301692" class="nav-call">Call Now</a>
     </div>
 </nav>
 
 <header class="hero">
     <div class="hero-content">
-        <h1>24/7 Vehicle Recovery & Transport Across Newry, Dundalk, Drogheda, Dublin & Surrounding Areas</h1>
+        <h1>24/7 Vehicle Recovery & Breakdown Assistance in Newry</h1>
         <p>
-            Professional, reliable and fully equipped recovery service for cars,
-            vans and light commercial vehicles across Newry and surrounding areas.
+            Car and van recovery across Newry, South Armagh, County Down, Dundalk, Drogheda and Dublin. Call day or night to arrange assistance.
         </p>
 
         <div class="buttons">
-            <a class="btn btn-primary" href="tel:+44 7910 301692">Call +44 7910 301692</a>
+            <a class="btn btn-primary" href="tel:+447910301692">Call +44 7910 301692</a>
             <a class="btn btn-secondary" href="#services">View Services</a>
         </div>
     </div>
 </header>
 
 <section class="about">
-    <img src="truck1.jpg" alt="GQ Recovery truck in Newry">
+    <img loading="lazy" decoding="async" src="truck1.jpg" alt="GQ Recovery truck in Newry">
 
     <div>
         <h3>Reliable Recovery When You Need It</h3>
@@ -397,8 +60,7 @@ footer{
         <br>
         <p>
             Whether your vehicle has broken down, needs collected, delivered to a
-            garage, transported to a dealership, or moved safely across Northern
-            Ireland, we are ready to help.
+            garage, transported to a dealership, or moved safely across Northern Ireland or the Republic of Ireland, we are ready to help.
         </p>
         <br>
         <p>
@@ -442,7 +104,7 @@ footer{
         <h2>Need a Vehicle Moved Today?</h2>
         <p>Call GQ Recovery now for recovery and transport in the Newry area.</p>
         <br>
-        <a class="btn btn-primary" href="tel:07910301692">07910 301692</a>
+        <a class="btn btn-primary" href="tel:+447910301692">07910 301692</a>
     </div>
 </section>
 
@@ -453,28 +115,27 @@ footer{
     </div>
 
     <div class="gallery">
-        <img src="truck1.jpg" alt="GQ Recovery vehicle transport">
-        <img src="truck2.jpg" alt="GQ Recovery breakdown service">
-        <img src="truck3.jpg" alt="GQ Recovery truck">
-        <img src="truck4.jpg" alt="GQ Recovery base">
+        <img loading="lazy" decoding="async" src="truck1.jpg" alt="GQ Recovery vehicle transport">
+        <img loading="lazy" decoding="async" src="truck2.jpg" alt="GQ Recovery breakdown service">
+        <img loading="lazy" decoding="async" src="truck3.jpg" alt="GQ Recovery truck">
+        <img loading="lazy" decoding="async" src="truck4.jpg" alt="GQ Recovery base">
     </div>
 </section>
 
 <section id="areas" class="areas">
     <div class="section-title">
         <h2>Areas Covered</h2>
-        <p>Fast response throughout Newry and surrounding areas.</p>
+        <p>Based in Newry, serving local villages and the cross-border corridor. Call to confirm availability and arrival estimates.</p>
     </div>
 
-    <div class="service-grid">
-        <div class="card area-card"><h3>Newry</h3></div>
-        <div class="card area-card"><h3>Warrenpoint</h3></div>
-        <div class="card area-card"><h3>Kilkeel</h3></div>
-        <div class="card area-card"><h3>Banbridge</h3></div>
-        <div class="card area-card"><h3>Armagh</h3></div>
-        <div class="card area-card"><h3>Dundalk</h3></div>
-    </div>
-</section>
+    <div class="service-grid"><a class="card area-card" href="vehicle-recovery-south-armagh.html"><h3>South Armagh</h3><p>Camlough, Bessbrook, Forkhill, Mullaghbawn, Crossmaglen, Cullyhanna and Silverbridge</p></a>
+<a class="card area-card" href="vehicle-recovery-armagh.html"><h3>Armagh & Markethill</h3><p>Armagh, Markethill, Loughgilly, Keady and Newtownhamilton</p></a>
+<a class="card area-card" href="vehicle-recovery-county-down.html"><h3>South Down & Banbridge</h3><p>Warrenpoint, Rostrevor, Kilkeel, Hilltown, Rathfriland and Banbridge</p></a>
+<a class="card area-card" href="vehicle-recovery-dundalk.html"><h3>Dundalk</h3><p>Dundalk, Omeath and Carlingford</p></a>
+<a class="card area-card" href="vehicle-recovery-drogheda.html"><h3>Drogheda</h3><p>Drogheda, Dunleer and Castlebellingham</p></a>
+<a class="card area-card" href="vehicle-recovery-dublin.html"><h3>Dublin</h3><p>Dublin, Swords and Balbriggan</p></a>
+<a class="card area-card" href="motorway-recovery.html"><h3>A1, N1 & M1</h3><p>A1 near Newry and Banbridge, N1 near the border and M1 towards Dundalk, Drogheda and Dublin</p></a>
+<a class="card area-card" href="vehicle-transport.html"><h3>Vehicle Transportation</h3><p>Newry, Northern Ireland and the Republic of Ireland</p></a></div></section><section><div class="faq"><h2>Breakdown recovery FAQs</h2><h3>Can I call at night?</h3><p>Yes, GQ Recovery takes recovery calls 24 hours a day, seven days a week.</p><h3>How much does recovery cost?</h3><p>Call with your vehicle, pickup location and destination for a quote. Costs depend on the job and distance.</p><h3>What information do you need?</h3><p>Tell us your location, vehicle type, whether it can roll and where it needs to go. If you are in immediate danger, contact emergency services first.</p></div></section>
 
 <section id="contact" class="contact">
     <div class="section-title">
@@ -486,13 +147,13 @@ footer{
         <div class="contact-box">
             <h3>Call Us</h3>
             <br>
-            <a href="tel:+44 7910 301692">+44 7910 301692</a>
+            <a href="tel:+447910301692">+44 7910 301692</a>
         </div>
 
         <div class="contact-box">
             <h3>Service Area</h3>
             <br>
-            <p>Newry, Northern Ireland and surrounding areas.</p>
+            <p>Newry, South Armagh, County Down, Dundalk, Drogheda and Dublin.</p>
         </div>
     </div>
 </section>
@@ -501,7 +162,7 @@ footer{
     © 2026 GQ Recovery | Vehicle Recovery & Transportation Services | Newry
 </footer>
 
-<a class="floating-call" href="tel:07910301692">Call Now</a>
+<a class="floating-call" href="tel:+447910301692">Call Now</a>
 
 </body>
 </html>
